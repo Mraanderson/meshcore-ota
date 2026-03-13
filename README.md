@@ -5,11 +5,11 @@ This guide covers OTA firmware updates for Room Server/Repeater or Repeater.
 1. Download the Firmware  
    - Go to https://flasher.meshcore.co.uk/  
    - Select **Room Server/Repeater** or **Repeater**  
-   - Download the **non-merged** `.bin` file
+   - Download the **non-merged** `.bin` file ( **WARNING** if you flash merged it will wipe the device)
 
 2. Connect to the Device  
    - Open the MeshCore companion app  
-   - Select your device  
+   - Select your device to be update
    - Log in with the **admin** password
 
 3. Open Remote Management  
