@@ -41,7 +41,3 @@ This guide covers OTA firmware updates for Room Server/Repeater or Repeater.
 - OTA network missing? Restart device, rerun `start ota`  
 - Stay connected to `MeshCore-OTA` during upload  
 - Ensure you’re using the correct non-merged `.bin`
-
-**Future Plans**  
-- Android app incoming—track progress or file issues at  
-https://github.com/Mraanderson/meshcore-ota/issues
